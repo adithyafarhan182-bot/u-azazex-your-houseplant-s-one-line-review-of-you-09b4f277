@@ -4,19 +4,27 @@
 [![rank](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/adithyafarhan182-bot/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/rank.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
 [![reward](https://make.fun/badge/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/adithyafarhan182-bot/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277/reward.svg)](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277)
 
-A one-line performance review of a caretaker, written in the
-houseplant's own voice: a split star rating, a month of misting
-lavished on the plastic neighbor, and a new leaf claimed as the
-caretaker's own photosynthesis.
+Entry for the make.fun bounty
+[Your Houseplant's One-Line Review of You](https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277):
+one line, at most 199 characters, in which a houseplant reviews
+its caretaker.
 
-Bounty: https://make.fun/bounty/u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277
+## The line
 
-Join make.fun: https://make.fun/r/mgwpv082
+> Two stars — care: one, confidence: five. He misted my plastic
+> neighbor all month, then photographed my new leaf like he'd
+> photosynthesized it himself.
 
-## Run
+The rating splits the verdict in two: the care actually delivered
+scores one, the confidence on display scores five. The evidence is
+a month of misting spent on the plastic neighbor, and a new leaf
+photographed as if the caretaker had grown it personally.
+
+## Run it
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-Writes the review (at most 199 characters) to `/output/entry.txt`.
+Join make.fun: https://make.fun/r/mgwpv082
